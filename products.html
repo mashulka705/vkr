@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Продукция — ТАЙГА. Каталог пиломатериалов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header-topbar">
+      <div class="header-topbar-inner">
+        <span class="header-topbar-region">Новосибирская область, Тогучинский р-н</span>
+        <span>Пн–Пт 9:00–18:00 &nbsp;·&nbsp; <a href="tel:89139189005">8 (913) 918-90-05</a></span>
+      </div>
+    </div>
+    <div class="header-inner">
+      <a href="index.html" class="logo-link">
+        <div class="logo-mark">T</div>
+        <div class="logo-text">
+          <div class="logo-name">ТАЙГА</div>
+          <div class="logo-sub">Лесопромышленная компания</div>
+        </div>
+      </a>
+      <div class="header-right" id="headerRight">
+        <nav class="nav">
+          <a href="index.html">Главная</a>
+          <a href="products.html" class="active">Продукция</a>
+          <a href="contacts.html">Контакты</a>
+        </nav>
+        <a href="contacts.html" class="header-cta">Заказать &#8594;</a>
+      </div>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <div class="page-breadcrumb">
+        <a href="index.html">Главная</a>
+        <span>/</span>
+        <span>Продукция</span>
+      </div>
+      <h1>Каталог пиломатериалов</h1>
+      <p>Восемь основных позиций — от чернового бруса до отделочной вагонки. Все материалы из Новосибирской области, собственное производство, ГОСТ.</p>
+    </div>
+  </section>
+
+  <!-- CATALOG -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="filters fade-in">
+        <button class="filter-btn active" data-filter="all">Все товары</button>
+        <button class="filter-btn" data-filter="brus">Брус</button>
+        <button class="filter-btn" data-filter="doska">Доска</button>
+        <button class="filter-btn" data-filter="otdelka">Отделка</button>
+        <button class="filter-btn" data-filter="bio">Биотопливо</button>
+      </div>
+
+      <div class="products-grid" id="catalogGrid">
+        <div class="product-card fade-in" data-category="brus">
+          <div class="product-img">
+            <img src="prod_brus_strg.jpg" alt="Брус строительный" loading="lazy">
+            <span class="product-badge">В наличии</span>
+          </div>
+          <div class="product-body">
+            <div class="product-cat">Брус</div>
+            <h3 class="product-name">Брус строительный</h3>
+            <p class="product-desc">Сосна естественной влажности. 100×100, 100×150, 150×150, 150×200 мм. Длина 6 м.</p>
+            <div class="product-foot">
+              <div class="product-price">от 14 500 ₽<span>за м³</span></div>
+              <a href="contacts.html" class="product-link">Заказать &#8594;</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="brus">
+          <div class="product-img">
+            <img src="prod_brus_clay.jpg" alt="Брус клееный" loading="lazy">
+            <span class="product-badge">Премиум</span>
+          </div>
+          <div class="product-body">
+            <div class="product-cat">Брус</div>
+            <h3 class="product-name">Брус клееный</h3>
+            <p class="product-desc">Сосна, ель. Камерная сушка, склейка по ГОСТ 20850. Стабильная геометрия для каркасов и домокомплектов.</p>
+            <div class="product-foot">
+              <div class="product-price">от 38 000 ₽<span>за м³</span></div>
+              <a href="contacts.html" class="product-link">Заказать &#8594;</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="brus">
+          <div class="product-img">
+            <img src="prod_brus_prof.jpg" alt="Брус профильный" loading="lazy">
+            <span class="product-badge">Сухой</span>
+          </div>
+          <div class="product-body">
+            <div class="product-cat">Брус</div>
+            <h3 class="product-name">Брус профильный</h3>
+            <p class="product-desc">Замок «гребень-паз». Сухой, влажность 14–18%. Подходит для домов под усадку и под чистовую отделку.</p>
+            <div class="product-foot">
+              <div class="product-price">от 22 000 ₽<span>за м³</span></div>
+              <a href="contacts.html" class="product-link">Заказать &#8594;</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="doska">
+          <div class="product-img">
+            <img src="prod_doska_obr.jpg" alt="Доска обрезная" loading="lazy">
+            <span class="product-badge">В наличии</span>
+          </div>
+          <div class="product-body">
+            <div class="product-cat">Доска</div>
+            <h3 class="product-name">Доска обрезная</h3>
+            <p class="product-desc">Толщина 25, 30, 40, 50 мм. Ширина 100–200 мм. Длина 6 м. ГОСТ 8486-86.</p>
+            <div class="product-foot">
+              <div class="product-price">от 12 800 ₽<span>за м³</span></div>
+              <a href="contacts.html" class="product-link">Заказать &#8594;</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="doska">
+          <div class="product-img">
+            <img src="prod_doska_pola.jpg" alt="Доска пола" loading="lazy">
+            <span class="product-badge">Шпунт</span>
+          </div>
+          <div class="product-body">
+            <div class="product-cat">Доска</div>
+            <h3 class="product-name">Доска пола</h3>
+            <p class="product-desc">Шпунтованная, толщина 28, 36 мм. Сосна, лиственница. Камерная сушка до 12% влажности.</p>
+            <div class="product-foot">
+              <div class="product-price">от 720 ₽<span>за м²</span></div>
+              <a href="contacts.html" class="product-link">Заказать &#8594;</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="doska">
+          <div class="product-img">
+            <img src="prod_doska_terr.jpg" alt="Доска террасная" loading="lazy">
+            <span class="product-badge">Лиственница</span>
+          </div>
+          <div class="product-body">
+            <div class="product-cat">Декинг</div>
+            <h3 class="product-name">Доска террасная</h3>
+            <p class="product-desc">Ангарская лиственница, профиль «вельвет» и гладкий. Толщина 27 мм, ширина 140 мм.</p>
+            <div class="product-foot">
+              <div class="product-price">от 1 850 ₽<span>за м²</span></div>
+              <a href="contacts.html" class="product-link">Заказать &#8594;</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="otdelka">
+          <div class="product-img">
+            <img src="prod_vagon.jpg" alt="Евровагонка" loading="lazy">
+            <span class="product-badge">Сорт A/B</span>
+          </div>
+          <div class="product-body">
+            <div class="product-cat">Отделка</div>
+            <h3 class="product-name">Евровагонка</h3>
+            <p class="product-desc">Профиль «софт-лайн» и «штиль». Толщина 12,5 мм, ширина 96 мм. Сосна, осина для бань.</p>
+            <div class="product-foot">
+              <div class="product-price">от 540 ₽<span>за м²</span></div>
+              <a href="contacts.html" class="product-link">Заказать &#8594;</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="otdelka">
+          <div class="product-img">
+            <img src="prod_block.jpg" alt="Блок-хаус" loading="lazy">
+            <span class="product-badge">В наличии</span>
+          </div>
+          <div class="product-body">
+            <div class="product-cat">Отделка</div>
+            <h3 class="product-name">Блок-хаус</h3>
+            <p class="product-desc">Имитация бревна для наружной и внутренней отделки. Толщина 28, 36, 45 мм. Сухой, шлифованный.</p>
+            <div class="product-foot">
+              <div class="product-price">от 780 ₽<span>за м²</span></div>
+              <a href="contacts.html" class="product-link">Заказать &#8594;</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="bio">
+          <div class="product-img">
+            <img src="prod_pellet.jpg" alt="Топливные пеллеты" loading="lazy">
+            <span class="product-badge">Биотопливо</span>
+          </div>
+          <div class="product-body">
+            <div class="product-cat">Биотопливо</div>
+            <h3 class="product-name">Пеллеты топливные</h3>
+            <p class="product-desc">Из чистой древесины без коры. Класс A1, диаметр 6 мм. В мешках 15 кг и биг-бэгах.</p>
+            <div class="product-foot">
+              <div class="product-price">от 9 800 ₽<span>за тонну</span></div>
+              <a href="contacts.html" class="product-link">Заказать &#8594;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band">
+    <div class="section-inner">
+      <div class="cta-band-inner fade-in">
+        <h2>Не нашли нужную <em>позицию?</em></h2>
+        <div class="cta-band-actions">
+          <a href="contacts.html" class="btn btn-primary">Уточнить наличие</a>
+          <a href="tel:89139189005" class="btn btn-outline">8 (913) 918-90-05</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo-link" style="margin-bottom:18px;">
+            <div class="logo-mark">T</div>
+            <div class="logo-text">
+              <div class="logo-name">ТАЙГА</div>
+              <div class="logo-sub">Лесопромышленная компания</div>
+            </div>
+          </div>
+          <p>Производство и поставка пиломатериалов из Новосибирской области. Полный цикл от лесозаготовки до отгрузки клиенту с 2021 года.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Навигация</h4>
+          <a href="index.html">Главная</a>
+          <a href="products.html">Продукция</a>
+          <a href="contacts.html">Контакты</a>
+          <a href="styleguide.html">Стайлгайд</a>
+        </div>
+        <div class="footer-col">
+          <h4>Продукция</h4>
+          <a href="products.html">Брус строительный</a>
+          <a href="products.html">Брус клееный</a>
+          <a href="products.html">Доска обрезная</a>
+          <a href="products.html">Декинг</a>
+          <a href="products.html">Вагонка</a>
+        </div>
+        <div class="footer-col">
+          <h4>Контакты</h4>
+          <a href="tel:89139189005">8 (913) 918-90-05</a>
+          <a href="mailto:e.abramenko1986@gmail.com">e.abramenko1986@gmail.com</a>
+          <span>с. Репьево,<br>ул. М. Баркова, 23</span>
+          <span>Пн–Пт 9:00–18:00</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2021–2025 «ТАЙГА». Все права защищены.</span>
+        <span>Новосибирская область</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

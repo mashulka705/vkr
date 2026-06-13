@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Стайлгайд — ТАЙГА</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header-topbar">
+      <div class="header-topbar-inner">
+        <span class="header-topbar-region">Новосибирская область, Тогучинский р-н</span>
+        <span>Пн–Пт 9:00–18:00 &nbsp;·&nbsp; <a href="tel:89139189005">8 (913) 918-90-05</a></span>
+      </div>
+    </div>
+    <div class="header-inner">
+      <a href="index.html" class="logo-link">
+        <div class="logo-mark">T</div>
+        <div class="logo-text">
+          <div class="logo-name">ТАЙГА</div>
+          <div class="logo-sub">Лесопромышленная компания</div>
+        </div>
+      </a>
+      <div class="header-right" id="headerRight">
+        <nav class="nav">
+          <a href="index.html">Главная</a>
+          <a href="products.html">Продукция</a>
+          <a href="contacts.html">Контакты</a>
+        </nav>
+        <a href="contacts.html" class="header-cta">Заказать &#8594;</a>
+      </div>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <div class="page-breadcrumb">
+        <a href="index.html">Главная</a>
+        <span>/</span>
+        <span>Стайлгайд</span>
+      </div>
+      <h1>Стайлгайд</h1>
+      <p>Дизайн-система проекта: цвета, типографика, кнопки, формы и базовые компоненты.</p>
+    </div>
+  </section>
+
+  <!-- STYLEGUIDE BODY -->
+  <section class="section">
+    <div class="section-inner">
+
+      <!-- COLORS -->
+      <div class="sg-section">
+        <h2>Цветовая палитра</h2>
+        <p class="sg-section-desc">Палитра построена на трёх основах: глубокий «чернильный» как фон, жжёная амбра как акцент и тёплый крем как нейтральный.</p>
+        <div class="sg-grid sg-grid--colors">
+          <div class="sg-color-tile">
+            <div class="sg-color-swatch" style="background:#181c1a;"></div>
+            <div class="sg-color-meta">
+              <div class="sg-color-name">Ink</div>
+              <div class="sg-color-hex">#181C1A</div>
+            </div>
+          </div>
+          <div class="sg-color-tile">
+            <div class="sg-color-swatch" style="background:#232825;"></div>
+            <div class="sg-color-meta">
+              <div class="sg-color-name">Ink Soft</div>
+              <div class="sg-color-hex">#232825</div>
+            </div>
+          </div>
+          <div class="sg-color-tile">
+            <div class="sg-color-swatch" style="background:#d97842;"></div>
+            <div class="sg-color-meta">
+              <div class="sg-color-name">Ember</div>
+              <div class="sg-color-hex">#D97842</div>
+            </div>
+          </div>
+          <div class="sg-color-tile">
+            <div class="sg-color-swatch" style="background:#e89868;"></div>
+            <div class="sg-color-meta">
+              <div class="sg-color-name">Ember Light</div>
+              <div class="sg-color-hex">#E89868</div>
+            </div>
+          </div>
+          <div class="sg-color-tile">
+            <div class="sg-color-swatch" style="background:#b85f2e;"></div>
+            <div class="sg-color-meta">
+              <div class="sg-color-name">Ember Dark</div>
+              <div class="sg-color-hex">#B85F2E</div>
+            </div>
+          </div>
+          <div class="sg-color-tile">
+            <div class="sg-color-swatch" style="background:#f5ede0;"></div>
+            <div class="sg-color-meta">
+              <div class="sg-color-name">Cream</div>
+              <div class="sg-color-hex">#F5EDE0</div>
+            </div>
+          </div>
+          <div class="sg-color-tile">
+            <div class="sg-color-swatch" style="background:#ebe1cf;"></div>
+            <div class="sg-color-meta">
+              <div class="sg-color-name">Cream Mid</div>
+              <div class="sg-color-hex">#EBE1CF</div>
+            </div>
+          </div>
+          <div class="sg-color-tile">
+            <div class="sg-color-swatch" style="background:#fafaf7; border:1px solid #ebe1cf;"></div>
+            <div class="sg-color-meta">
+              <div class="sg-color-name">Paper</div>
+              <div class="sg-color-hex">#FAFAF7</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TYPOGRAPHY -->
+      <div class="sg-section">
+        <h2>Типографика</h2>
+        <p class="sg-section-desc">Дисплейная пара — Unbounded (заголовки, акцентные элементы) и Manrope (основной текст, интерфейс). Все начертания подключены через Google Fonts.</p>
+        <div class="sg-type-row">
+          <div style="font-family:'Unbounded'; font-size:3.4rem; font-weight:700; text-transform:uppercase; line-height:1.1;">Заголовок H1</div>
+          <div class="sg-type-meta"><span>Unbounded</span><span>700</span><span>54px / 1.1</span><span>uppercase</span></div>
+        </div>
+        <div class="sg-type-row">
+          <div style="font-family:'Unbounded'; font-size:2.4rem; font-weight:600; text-transform:uppercase;">Заголовок H2</div>
+          <div class="sg-type-meta"><span>Unbounded</span><span>600</span><span>38px / 1.15</span><span>uppercase</span></div>
+        </div>
+        <div class="sg-type-row">
+          <div style="font-family:'Unbounded'; font-size:1.4rem; font-weight:600; text-transform:uppercase;">Заголовок H3</div>
+          <div class="sg-type-meta"><span>Unbounded</span><span>600</span><span>22px / 1.2</span><span>uppercase</span></div>
+        </div>
+        <div class="sg-type-row">
+          <div style="font-family:'Manrope'; font-size:1.1rem; font-weight:400; line-height:1.7;">Основной абзац — Manrope Regular. Используется для длинных текстов в карточках, описаниях и в основной массе интерфейса. Размер 17–18 пикселей, межстрочный 1.6–1.7.</div>
+          <div class="sg-type-meta"><span>Manrope</span><span>400</span><span>17px / 1.7</span></div>
+        </div>
+        <div class="sg-type-row">
+          <div style="font-family:'Manrope'; font-size:.78rem; font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:#b85f2e;">Кикер · надсекционный</div>
+          <div class="sg-type-meta"><span>Manrope</span><span>600</span><span>12px</span><span>letter-spacing 0.18em</span><span>uppercase</span></div>
+        </div>
+      </div>
+
+      <!-- BUTTONS -->
+      <div class="sg-section">
+        <h2>Кнопки</h2>
+        <p class="sg-section-desc">Четыре типа кнопок. Анимация на hover: подъём на 2px и подсветка тенью.</p>
+        <div class="sg-btns">
+          <button class="btn btn-primary">Заказать &#8594;</button>
+          <button class="btn btn-outline-dark">Подробнее</button>
+          <button class="btn btn-ghost">Узнать больше &#8594;</button>
+        </div>
+        <div style="background:var(--ink); padding:32px; border-radius:8px; margin-top:24px;" class="sg-btns">
+          <button class="btn btn-primary">Главное действие</button>
+          <button class="btn btn-outline">Второстепенное</button>
+        </div>
+      </div>
+
+      <!-- FORM ELEMENTS -->
+      <div class="sg-section">
+        <h2>Поля форм</h2>
+        <p class="sg-section-desc">Светлая и тёмная версия инпутов. На фокусе — оранжевый бордер.</p>
+        <div class="sg-form-row">
+          <div class="calc-group">
+            <label class="calc-label">Имя</label>
+            <input type="text" class="calc-input" placeholder="Иван">
+          </div>
+          <div class="calc-group">
+            <label class="calc-label">Тип материала</label>
+            <select class="calc-select">
+              <option>Брус строительный</option>
+              <option>Доска обрезная</option>
+              <option>Вагонка</option>
+            </select>
+          </div>
+        </div>
+        <div style="background:var(--ink); padding:32px; border-radius:8px; margin-top:24px; max-width:600px;">
+          <div class="form-group">
+            <label class="form-label">Тёмная версия</label>
+            <input type="text" class="form-input" placeholder="email@example.com">
+          </div>
+        </div>
+      </div>
+
+      <!-- CARDS -->
+      <div class="sg-section">
+        <h2>Карточки</h2>
+        <p class="sg-section-desc">Карточка товара и карточка отзыва — два базовых паттерна.</p>
+        <div class="sg-card-row">
+          <div class="product-card">
+            <div class="product-img" style="background:linear-gradient(135deg, #c8a880, #8b6240);"></div>
+            <div class="product-body">
+              <div class="product-cat">Брус</div>
+              <h3 class="product-name">Пример карточки</h3>
+              <p class="product-desc">Краткое описание продукта в 1–2 строки. Лаконично и по сути.</p>
+              <div class="product-foot">
+                <div class="product-price">от 14 500 ₽<span>за м³</span></div>
+                <a href="#" class="product-link">Заказать &#8594;</a>
+              </div>
+            </div>
+          </div>
+          <div class="test-card">
+            <div class="test-quote">&ldquo;</div>
+            <p class="test-text">Пример отзыва. Карточка с текстом и подписью клиента. Используется в секции «Что говорят клиенты» на главной странице.</p>
+            <div class="test-meta">
+              <div class="test-avatar">К</div>
+              <div>
+                <div class="test-name">Клиент Имярек</div>
+                <div class="test-role">Должность, город</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SPACING -->
+      <div class="sg-section">
+        <h2>Сетка и пропорции</h2>
+        <p class="sg-section-desc">Базовый контейнер 1240px, отступы 28px по краям. Вертикальные отступы секций — 110px на десктопе, 70px на мобильных.</p>
+        <div style="display:flex; gap:14px; align-items:flex-end; padding:20px; background:var(--cream); border-radius:8px;">
+          <div style="width:8px; height:8px; background:var(--ember);"></div>
+          <div style="width:16px; height:16px; background:var(--ember);"></div>
+          <div style="width:24px; height:24px; background:var(--ember);"></div>
+          <div style="width:32px; height:32px; background:var(--ember);"></div>
+          <div style="width:48px; height:48px; background:var(--ember);"></div>
+          <div style="width:64px; height:64px; background:var(--ember);"></div>
+          <div style="width:96px; height:96px; background:var(--ember);"></div>
+        </div>
+        <div style="display:flex; gap:14px; align-items:flex-end; margin-top:8px; font-size:.78rem; color:var(--text-light);">
+          <span style="width:8px; text-align:center;">8</span>
+          <span style="width:16px; text-align:center;">16</span>
+          <span style="width:24px; text-align:center;">24</span>
+          <span style="width:32px; text-align:center;">32</span>
+          <span style="width:48px; text-align:center;">48</span>
+          <span style="width:64px; text-align:center;">64</span>
+          <span style="width:96px; text-align:center;">96 px</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo-link" style="margin-bottom:18px;">
+            <div class="logo-mark">T</div>
+            <div class="logo-text">
+              <div class="logo-name">ТАЙГА</div>
+              <div class="logo-sub">Лесопромышленная компания</div>
+            </div>
+          </div>
+          <p>Производство и поставка пиломатериалов из Новосибирской области. Полный цикл от лесозаготовки до отгрузки клиенту с 2021 года.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Навигация</h4>
+          <a href="index.html">Главная</a>
+          <a href="products.html">Продукция</a>
+          <a href="contacts.html">Контакты</a>
+          <a href="styleguide.html">Стайлгайд</a>
+        </div>
+        <div class="footer-col">
+          <h4>Продукция</h4>
+          <a href="products.html">Брус строительный</a>
+          <a href="products.html">Брус клееный</a>
+          <a href="products.html">Доска обрезная</a>
+          <a href="products.html">Декинг</a>
+          <a href="products.html">Вагонка</a>
+        </div>
+        <div class="footer-col">
+          <h4>Контакты</h4>
+          <a href="tel:89139189005">8 (913) 918-90-05</a>
+          <a href="mailto:e.abramenko1986@gmail.com">e.abramenko1986@gmail.com</a>
+          <span>с. Репьево,<br>ул. М. Баркова, 23</span>
+          <span>Пн–Пт 9:00–18:00</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2021–2025 «ТАЙГА». Все права защищены.</span>
+        <span>Новосибирская область</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
